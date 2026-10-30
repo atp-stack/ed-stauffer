@@ -6,6 +6,7 @@ import { BookCover3D } from "@/components/BookCover3D";
 import { Button } from "@/components/Button";
 import { Carousel } from "@/components/Carousel";
 import { JsonLd } from "@/components/JsonLd";
+import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { ParcelCover } from "@/components/ParcelCover";
 import { Reveal } from "@/components/Reveal";
 import { coverAlt, FORTHCOMING_LABEL, getBook, sortedBooks, type Book } from "@/data/books";
@@ -171,10 +172,7 @@ export default async function BookPage({ params }: Props) {
                     <p className="max-w-prose text-ash">
                       This title has not been released yet. Join the list to be notified when it is.
                     </p>
-                    {/* Replaced by <NewsletterSignup /> in Phase 5. */}
-                    <Button href="/contact#newsletter" size="lg" className="mt-6">
-                      Notify me when it&rsquo;s released
-                    </Button>
+                    <NewsletterSignup buttonLabel="Notify me" className="mt-6" />
                   </>
                 ) : links.length > 0 ? (
                   <ul className="flex flex-wrap gap-4">

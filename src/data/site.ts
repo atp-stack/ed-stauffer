@@ -10,6 +10,12 @@ export const site = {
     "The home of The Ed Stauffer Legacy Editions: ten novels by the late Ed Stauffer, personally edited and presented by Janice Stauffer.",
   sealText:
     "A Posthumous Tribute. Personally Edited and Presented by Janice Stauffer. Under the Imprint of Janice Stauffer Publishing.",
+  // Page&Pixel handles enquiries for this site.
+  contact: {
+    email: "info@page-and-pixel.com",
+    phone: "(734) 235-5802",
+    phoneHref: "tel:+17342355802",
+  },
   nav: [
     { label: "Home", href: "/" },
     { label: "Books", href: "/books" },

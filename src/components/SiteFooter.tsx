@@ -1,7 +1,7 @@
 import Link from "next/link";
-import { Button } from "@/components/Button";
 import { GhostLight } from "@/components/GhostLight";
 import { LegacySeal } from "@/components/LegacySeal";
+import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { SocialLinks } from "@/components/SocialLinks";
 import { Wordmark } from "@/components/Wordmark";
 import { site } from "@/data/site";
@@ -40,10 +40,7 @@ export function SiteFooter() {
             <p className="max-w-[40ch] text-small text-ash">
               Be notified when the next Legacy Edition is released.
             </p>
-            {/* Replaced by <NewsletterSignup /> in Phase 5. */}
-            <Button href="/contact#newsletter" variant="outline" className="mt-6">
-              Join the list
-            </Button>
+            <NewsletterSignup className="mt-6" />
             <h2 className="label mb-4 mt-10 text-gold">Follow {site.publisher}</h2>
             <SocialLinks />
           </div>

@@ -6,6 +6,7 @@ import { BookCover3D } from "@/components/BookCover3D";
 import { Button } from "@/components/Button";
 import { Carousel } from "@/components/Carousel";
 import { LegacySeal } from "@/components/LegacySeal";
+import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { Reveal } from "@/components/Reveal";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Wordmark } from "@/components/Wordmark";
@@ -240,16 +241,14 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 7 — Newsletter. Replaced by <NewsletterSignup /> in Phase 5. */}
+      {/* 7 — Newsletter */}
       <section aria-labelledby="newsletter-title" className="grain spotlight border-t border-smoke bg-ink py-section">
         <Reveal className="mx-auto flex max-w-3xl flex-col items-center px-gutter text-center">
           <p className="label mb-4 text-gold">Stay in the audience</p>
           <h2 id="newsletter-title" className="text-h2 text-bone">
             Be notified when the next Legacy Edition is released
           </h2>
-          <Button href="/contact#newsletter" size="lg" className="mt-10">
-            Join the list
-          </Button>
+          <NewsletterSignup className="mt-10" />
         </Reveal>
       </section>
     </>

@@ -30,9 +30,9 @@ Set these in `.env.local` locally and under **Project Settings → Environment V
 | Variable | Required | Purpose |
 |---|---|---|
 | `NEXT_PUBLIC_SITE_URL` | Yes (production) | Canonical URL, Open Graph, sitemap |
-| `RESEND_API_KEY` | No | Contact form delivery. Without it the form falls back to a mailto link |
-| `CONTACT_TO_EMAIL` | With Resend | Where contact messages are sent |
-| `CONTACT_FROM_EMAIL` | With Resend | Verified sender address in Resend |
+| `RESEND_API_KEY` | No | Contact form delivery and newsletter signups (stored as Resend contacts). Without it the forms fall back to a mailto link |
+| `CONTACT_FROM_EMAIL` | With Resend | Sender on a domain verified in Resend. Without it the contact form falls back to a mailto link |
+| `CONTACT_TO_EMAIL` | No | Overrides where contact messages go. Defaults to `contact.email` in `src/data/site.ts` |
 | `NEXT_PUBLIC_ENABLE_ANALYTICS` | No | `true` enables Vercel Analytics |
 
 ## Project structure
