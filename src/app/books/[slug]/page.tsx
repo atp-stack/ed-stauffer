@@ -193,9 +193,13 @@ export default async function BookPage({ params }: Props) {
                 ) : (
                   <>
                     <p className="label text-ash"></p>
-                    <Button href="/contact#newsletter" variant="outline" className="mt-5">
-                      Buy Now!
-                    </Button>
+                    <Button
+  href={book.buyLinks.other?.url || "/contact#newsletter"}
+  variant="outline"
+  className="mt-5"
+>
+  Buy Now!
+</Button>
                   </>
                 )}
               </div>
