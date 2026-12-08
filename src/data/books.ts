@@ -66,7 +66,7 @@ export const books: Book[] = [
     tags: ["crime", "detective"],
     buyLinks: {
   other: {
-    label: "IngramSpark",
+    label: "BUY NOW!",
     url: "https://shop.ingramspark.com/b/084?params=9GqFuQm1V4y1GgsHU4PNexJtdPQy0t9hth92uyFeo3l",
   },
 },
