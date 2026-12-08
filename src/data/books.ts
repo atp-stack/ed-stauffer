@@ -86,6 +86,12 @@ export const books: Book[] = [
     title: "The Disappearing Money",
     genre: "Crime & Detective",
     tags: ["crime", "mystery"],
+    buyLinks: {
+  other: {
+    label: "BUY NOW!",
+    url: "https://shop.ingramspark.com/b/084?params=WBPh4oKvGNKUdVq4Qu2dWO96vnlFojU9T6K0bYcnAAj",
+  },
+},
     setting: "Colorado mountains",
     hook: "A fortune vanished from a plane crash. He found it — then it vanished again.", // DRAFT — client to approve
     synopsis: [
@@ -102,6 +108,12 @@ export const books: Book[] = [
     title: "Your Soul to Keep",
     genre: "Supernatural",
     tags: ["supernatural", "dark fantasy"],
+     buyLinks: {
+  other: {
+    label: "BUY NOW!",
+    url: "https://shop.ingramspark.com/b/084?params=EpmLh5o2ERG6YUjQFj2HtEPanlsjgTXwFVNR6AfxLD9",
+  },
+},
     setting: "Across the world, across millennia",
     hook: "A reaper who has never questioned his master begins to question everything.", // DRAFT — client to approve
     synopsis: [
@@ -119,6 +131,12 @@ export const books: Book[] = [
     title: "The Butcher's Helper",
     genre: "Western",
     tags: ["western", "frontier justice"],
+      buyLinks: {
+  other: {
+    label: "BUY NOW!",
+    url: "https://shop.ingramspark.com/b/084?params=XU8KGRieMqNyzLs05PhQFZ9EIkT3pe5TvTwLTHQkrPm",
+  },
+},
     setting: "Crooked Creek, Wyoming",
     hook: "Mistaken for a gunfighter, he's left for dead — and the town's crooked lawmen aren't finished.", // DRAFT — client to approve
     synopsis: [
@@ -135,6 +153,12 @@ export const books: Book[] = [
     title: "Below Zero Interrupted",
     genre: "Thriller",
     tags: ["thriller", "survival"],
+     buyLinks: {
+  other: {
+    label: "BUY NOW!",
+    url: "https://shop.ingramspark.com/b/084?params=o4pvMdLunP5WYw20gtU1tA7dYEMZfGQkOUBVMjIJO28",
+  },
+},
     setting: "Remote Alaska",
     hook: "He came to the Alaskan wilderness for solitude. The snow brought uninvited guests.", // DRAFT — client to approve
     synopsis: [
@@ -152,6 +176,12 @@ export const books: Book[] = [
     subtitle: "A Thriller",
     genre: "Thriller",
     tags: ["thriller", "action"],
+     buyLinks: {
+  other: {
+    label: "BUY NOW!",
+    url: "https://shop.ingramspark.com/b/084?params=d8dJJQJtfSWKks6yBWp4osEjBcMPxGVuUSlynYJeCNm",
+  },
+},
     // setting: TODO
     hook: "A retired government assassin built a quiet life. His past just found it.", // DRAFT — client to approve
     synopsis: [
@@ -172,6 +202,12 @@ export const books: Book[] = [
     subtitle: "A Hawaii Crime Thriller",
     genre: "Crime & Detective",
     tags: ["crime", "detective", "thriller"],
+     buyLinks: {
+  other: {
+    label: "BUY NOW!",
+    url: "https://shop.ingramspark.com/b/084?params=2GkXNlNQUOehoPCL7HhUICzmjJP0e9WYifsXOFvrHjm",
+  },
+},
     setting: "Honolulu, Hawaii",
     hook: "She named her attacker. He was already in the morgue.", // DRAFT — client to approve
     synopsis: [
@@ -189,6 +225,12 @@ export const books: Book[] = [
     title: "Spirits",
     genre: "Supernatural",
     tags: ["supernatural", "psychological"],
+      buyLinks: {
+  other: {
+    label: "BUY NOW!",
+    url: "https://shop.ingramspark.com/b/084?params=hbOnIUX1vQ6XPcfNuGWMYcW2gBcOd7q18Gh0vr0TJxw",
+  },
+},
     // setting: TODO
     hook: "His nightmares have a cause — and it isn't of this world.", // DRAFT — client to approve
     synopsis: [
@@ -207,6 +249,12 @@ export const books: Book[] = [
     title: "There Won't Be a Christmas",
     genre: "Holiday",
     tags: ["holiday", "fable"],
+    buyLinks: {
+  other: {
+    label: "BUY NOW!",
+    url: "https://shop.ingramspark.com/b/084?params=7o40paC8uLRQnD1N380GcwQkVUwUp4CRyPAM7lEckZN",
+  },
+},
     setting: "The North Pole",
     hook: "This year, Santa Claus has decided to stay home.", // DRAFT — client to approve
     synopsis: [
@@ -223,6 +271,12 @@ export const books: Book[] = [
     title: "My Ex",
     genre: "Comedy",
     tags: ["comedy"],
+    buyLinks: {
+  other: {
+    label: "BUY NOW!",
+    url: "https://shop.ingramspark.com/b/084?params=RXNpfIO1MIhlCUzRSONfFVdzLsBaM4AIZ2sj9R7UGE5",
+  },
+},
     hook: "The judge gave him a divorce — and gave his ex-wife his condo.", // DRAFT — client to approve
     // Client's wording kept as supplied. "Unwilling to leave" attaches oddly
     // to the coworkers — to be confirmed (flag in the Phase 3 summary).
