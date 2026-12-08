@@ -286,7 +286,7 @@ export const books: Book[] = [
     contentNotes: [],
     // When the real cover arrives, change `cover` and `status` — nothing else.
     cover: "/images/covers/my-ex-cover.jpg",
-    status: "forthcoming",
+    status: "available",
     order: 10,
   },
 ];
