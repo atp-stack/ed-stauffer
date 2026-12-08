@@ -65,8 +65,11 @@ export const books: Book[] = [
     genre: "Crime & Detective",
     tags: ["crime", "detective"],
     buyLinks: {
-      "https://shop.ingramspark.com/b/084?params=9GqFuQm1V4y1GgsHU4PNexJtdPQy0t9hth92uyFeo3l",
-    },
+  other: {
+    label: "IngramSpark",
+    url: "https://shop.ingramspark.com/b/084?params=9GqFuQm1V4y1GgsHU4PNexJtdPQy0t9hth92uyFeo3l",
+  },
+},
     // setting: TODO
     hook: "One missing girl. Four deaths. A deputy who won't stop until he connects them.", // DRAFT — client to approve
     synopsis: [
