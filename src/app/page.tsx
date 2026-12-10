@@ -93,18 +93,9 @@ export default function HomePage() {
       </section>
 
       {/* 2 — Featured book */}
-      <section id="featured" aria-labelledby="featured-title" className="grain scroll-mt-20 border-t border-smoke bg-ink py-section">
-        <div className="mx-auto grid max-w-site items-center gap-14 px-gutter lg:grid-cols-[0.9fr_1.1fr] lg:gap-24">
-          <Reveal className="spotlight-soft flex justify-center py-6">
-            <Link href={`/books/${featured.slug}`} className="block w-[min(72%,20rem)] rounded-[2px]">
-              <BookCover3D
-                src={featuredCover?.src}
-                blurDataURL={featuredCover?.blurDataURL}
-                alt={coverAlt(featured)}
-                title={featured.title}
-                sizes="(min-width: 1024px) 320px, 70vw"
-              />
-        <FeaturedBookRotator />
+    <section id="featured" aria-labelledby="featured-title" className="grain scroll-mt-20 border-t border-smoke bg-ink py-section">
+        <div className="mx-auto max-w-site px-gutter">
+          <FeaturedBookRotator />
         </div>
       </section>
 
