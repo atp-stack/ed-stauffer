@@ -5,6 +5,7 @@ import { BookCard } from "@/components/BookCard";
 import { BookCover3D } from "@/components/BookCover3D";
 import { Button } from "@/components/Button";
 import { Carousel } from "@/components/Carousel";
+import { FeaturedBookRotator } from "@/components/FeaturedBookRotator";
 import { LegacySeal } from "@/components/LegacySeal";
 import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { Reveal } from "@/components/Reveal";
@@ -103,24 +104,7 @@ export default function HomePage() {
                 title={featured.title}
                 sizes="(min-width: 1024px) 320px, 70vw"
               />
-            </Link>
-          </Reveal>
-          <Reveal delay={0.12}>
-            <p className="label mb-4 text-gold">Featured Legacy Edition &middot; {featured.genre}</p>
-            <h2 id="featured-title" className="text-h1 text-bone">
-              {featured.title}
-            </h2>
-            {featured.subtitle && <p className="mt-2 font-display text-h3 font-medium italic text-ash">{featured.subtitle}</p>}
-            <div className="mt-6 flex items-center gap-3" aria-hidden="true">
-              <span className="h-1.5 w-1.5 rotate-45 bg-gold" />
-              <span className="h-px w-20 bg-gold/70" />
-            </div>
-            <p className="mt-8 max-w-prose font-display text-lead font-medium italic text-bone">{featured.hook}</p>
-            <p className="mt-5 max-w-prose text-ash">{featured.synopsis[0]}</p>
-            <Button href={`/books/${featured.slug}`} variant="outline" className="mt-10">
-              Discover the book
-            </Button>
-          </Reveal>
+        <FeaturedBookRotator />
         </div>
       </section>
 
